@@ -15,6 +15,14 @@
   <link rel="stylesheet" href="fonts.css" />
 
   <link rel="stylesheet" href="styles.css?v=20260925" />
+  <style>
+    .nuni-credit { text-align: center; color: var(--ink); font-size: .95rem; line-height: 1.6; text-wrap: balance; }
+    .nuni-credit p { margin: 0; }
+    .audience-gate-panel .nuni-credit { margin-top: 1.6rem; padding-top: 1.2rem; border-top: 1px solid rgba(51,64,90,.13); }
+    .site-footer .nuni-credit { margin-bottom: .65rem; }
+    .nuni-credit .contact { display: inline-flex; min-height: 44px; align-items: center; padding-inline: .5rem; color: #295878; font-weight: 500; text-underline-offset: .2em; }
+    .nuni-credit .contact:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+  </style>
 </head>
 <body>
 
@@ -70,6 +78,10 @@
           </span>
           <span class="audience-arrow" aria-hidden="true">←</span>
         </button>
+      </div>
+      <div class="nuni-credit">
+        <p data-i18n="developer_credit">פותח ע"י ד"ר גבריאלה אשכנזי, מנהלת היחידה להרדמת ילדים, מרכז הרפואי שערי צדק</p>
+        <a class="contact" href="mailto:nuni.feedback@gmail.com" data-i18n="feedback_label">שליחת משוב</a>
       </div>
     </div>
   </div>
@@ -404,6 +416,10 @@
 
   <footer class="site-footer">
     <div class="wrap">
+      <div class="nuni-credit">
+        <p data-i18n="developer_credit">פותח ע"י ד"ר גבריאלה אשכנזי, מנהלת היחידה להרדמת ילדים, מרכז הרפואי שערי צדק</p>
+        <a class="contact" href="mailto:nuni.feedback@gmail.com" data-i18n="feedback_label">שליחת משוב</a>
+      </div>
       <p class="footer-made" data-i18n="footer_made">נבנה בְּאהבה כדי לעזור לילדים להרגיש רגועים ומוכנים.</p>
       <p class="footer-disclaimer lang-optional" data-i18n="gender_note">האתר כתוב בלשון זכר מטעמי נוחות הקריאה, ומיועד לכל המגדרים כאחד.</p>
       <p class="footer-disclaimer" data-i18n="footer_disclaimer">אינו תחליף לייעוץ רפואי מקצועי.</p>
@@ -411,6 +427,25 @@
   </footer>
 
   <script src="i18n.js?v=20260925-2"></script>
+  <script>
+    const creditTranslations = {
+      he: ["פותח ע\"י ד\"ר גבריאלה אשכנזי, מנהלת היחידה להרדמת ילדים, מרכז הרפואי שערי צדק", "שליחת משוב", "משוב על אתר נוני", "נא לא לכלול פרטים מזהים או מידע רפואי."],
+      en: ["Developed by Dr. Gabriella Aschkenasy, Director of the Pediatric Anesthesia Unit, Shaare Zedek Medical Center", "Send feedback", "Feedback on Nuni", "Please leave out identifying details and medical information."],
+      ar: ["طوّرت الموقع الدكتورة غابرييلا أشكنازي، مديرة وحدة تخدير الأطفال في المركز الطبي شعاري تسيدك", "إرسال ملاحظات", "ملاحظات حول موقع نوني", "يرجى عدم تضمين معلومات طبية أو تفاصيل تكشف الهوية."],
+      ru: ["Сайт разработала д-р Габриэлла Ашкенази, руководитель отделения детской анестезии медицинского центра «Шаарей Цедек»", "Оставить отзыв", "Отзыв о сайте «Нуни»", "Не указывайте личные данные и медицинскую информацию."],
+      fr: ["Site conçu par la Dre Gabriella Aschkenasy, cheffe de l’unité d’anesthésie pédiatrique du centre médical Shaare Zedek", "Donner un avis", "Avis sur le site Nuni", "Merci de ne pas inclure de données personnelles ou médicales."],
+    };
+    for (const [lang, [developer_credit, feedback_label, feedback_subject, feedback_privacy]] of Object.entries(creditTranslations)) {
+      Object.assign(I18N[lang], { developer_credit, feedback_label, feedback_subject, feedback_privacy });
+    }
+    window.addEventListener("nuni:langchange", ({ detail: { dict } }) => {
+      const subject = encodeURIComponent(dict.feedback_subject);
+      const body = encodeURIComponent(dict.feedback_privacy + "\r\n\r\n");
+      document.querySelectorAll(".nuni-credit .contact").forEach(link => {
+        link.href = "mailto:nuni.feedback@gmail.com?subject=" + subject + "&body=" + body;
+      });
+    });
+  </script>
   <script src="app.js?v=20260925"></script>
   <script src="quiz.js?v=20260925"></script>
 </body>
