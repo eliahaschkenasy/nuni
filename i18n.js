@@ -101,6 +101,10 @@ const I18N = {
     photo_gallery_intro: "תמונות אמיתיות יכולות לעזור להכיר את הציוד לפני שמגיעים לבית החולים. בכל בית חולים הציוד יכול להיראות מעט שונה.",
     photo_stethoscope: "סטטוסקופ אמיתי",
     photo_iv: "צינורית קטנה ביד עם מדבקות של דובים",
+    photo_iv_tape: "צינורית ביד עם מדבקה",
+    photo_iv_wrap: "צינורית ביד עם חבישה כחולה",
+    photo_oximeter: "מד סטורציה על האצבע",
+    photo_oximeter_alt: "מד סטורציה במבט נוסף",
     photo_rabbit_lying: "הארנב מתרגל לנשום דרך המסכה בשכיבה",
     photo_rabbit_sitting: "הארנב מחזיק את המסכה בעדינות",
     photo_goat: "העז מכירה את המסכה מקרוב",
@@ -206,6 +210,10 @@ const I18N = {
     photo_gallery_intro: "Real photos can help you recognize the equipment before you arrive at the hospital. It may look a little different in each hospital.",
     photo_stethoscope: "A real stethoscope",
     photo_iv: "A small IV tube in the hand with bear stickers",
+    photo_iv_tape: "An IV cannula secured with tape",
+    photo_iv_wrap: "An IV cannula with a blue bandage",
+    photo_oximeter: "A pulse oximeter on the finger",
+    photo_oximeter_alt: "Another view of the pulse oximeter",
     photo_rabbit_lying: "The rabbit practices breathing through the mask while lying down",
     photo_rabbit_sitting: "The rabbit holds the mask gently",
     photo_goat: "The goat gets to know the mask up close",
@@ -311,6 +319,10 @@ const I18N = {
     photo_gallery_intro: "قد تساعدك الصور الحقيقية على التعرّف إلى المعدات قبل الوصول إلى المستشفى. وقد تبدو مختلفة قليلًا من مستشفى إلى آخر.",
     photo_stethoscope: "سماعة طبيب حقيقية",
     photo_iv: "كانيولا وريدية صغيرة في اليد مع ملصقات دببة",
+    photo_iv_tape: "كانيولا وريدية مثبتة بلاصق طبي",
+    photo_iv_wrap: "كانيولا وريدية مع ضمادة زرقاء",
+    photo_oximeter: "جهاز قياس الأكسجين على الإصبع",
+    photo_oximeter_alt: "جهاز قياس الأكسجين من زاوية أخرى",
     photo_rabbit_lying: "يتدرّب الأرنب على التنفس عبر القناع وهو مستلقٍ",
     photo_rabbit_sitting: "يمسك الأرنب القناع بلطف",
     photo_goat: "تتعرّف العنزة إلى القناع عن قرب",
@@ -416,6 +428,10 @@ const I18N = {
     photo_gallery_intro: "Настоящие фотографии помогут узнать оборудование до приезда в больницу. В разных больницах оно может выглядеть немного иначе.",
     photo_stethoscope: "Настоящий стетоскоп",
     photo_iv: "Маленький внутривенный катетер на руке с наклейками мишек",
+    photo_iv_tape: "Внутривенный катетер, закреплённый пластырем",
+    photo_iv_wrap: "Внутривенный катетер с синей повязкой",
+    photo_oximeter: "Пульсоксиметр на пальце",
+    photo_oximeter_alt: "Пульсоксиметр с другого ракурса",
     photo_rabbit_lying: "Кролик тренируется дышать через маску лёжа",
     photo_rabbit_sitting: "Кролик мягко держит маску",
     photo_goat: "Козочка знакомится с маской поближе",
@@ -521,6 +537,10 @@ const I18N = {
     photo_gallery_intro: "De vraies photos peuvent t’aider à reconnaître le matériel avant d’arriver à l’hôpital. Il peut être un peu différent dans chaque hôpital.",
     photo_stethoscope: "Un vrai stéthoscope",
     photo_iv: "Un petit cathéter dans la main avec des autocollants oursons",
+    photo_iv_tape: "Un cathéter maintenu par un pansement adhésif",
+    photo_iv_wrap: "Un cathéter avec un bandage bleu",
+    photo_oximeter: "Un oxymètre de pouls sur le doigt",
+    photo_oximeter_alt: "L’oxymètre de pouls sous un autre angle",
     photo_rabbit_lying: "Le lapin s’entraîne à respirer dans le masque en étant allongé",
     photo_rabbit_sitting: "Le lapin tient doucement le masque",
     photo_goat: "La chèvre découvre le masque de près",
@@ -1144,7 +1164,7 @@ const LITTLE_EQUIPMENT_HE = {
     eyebrow: "הַצִּיּוּד הָאֲמִתִּי מִקָּרוֹב",
     title: "רוֹאִים אֵיךְ זֶה נִרְאֶה",
     intro: "תְּמוּנוֹת אֲמִתִּיּוֹת יְכוֹלוֹת לַעֲזֹר לְהַכִּיר אֶת הַצִּיּוּד לִפְנֵי שֶׁמַּגִּיעִים לְבֵית הַחוֹלִים. בְּכָל בֵּית חוֹלִים הַצִּיּוּד יָכוֹל לְהֵרָאוֹת קְצָת אַחֶרֶת.",
-    captions: ["סְטֶטוֹסְקוֹפּ אֲמִתִּי", "צִנּוֹרִית קְטַנָּה בַּיָּד עִם מַדְבֵּקוֹת שֶׁל דֻּבִּים", "הָאַרְנָב מִתְרַגֵּל לִנְשֹׁם דֶּרֶךְ הַמַּסֵּכָה בִּשְׁכִיבָה", "הָאַרְנָב מַחֲזִיק אֶת הַמַּסֵּכָה בַּעֲדִינוּת", "הָעֵז מַכִּירָה אֶת הַמַּסֵּכָה מִקָּרוֹב"]
+    captions: ["סְטֶטוֹסְקוֹפּ אֲמִתִּי", "צִנּוֹרִית קְטַנָּה בַּיָּד עִם מַדְבֵּקוֹת שֶׁל דֻּבִּים", "צִנּוֹרִית בַּיָּד עִם מַדְבֵּקָה", "צִנּוֹרִית בַּיָּד עִם חֲבִישָׁה כְּחֻלָּה", "מַד סְטוּרַצְיָה עַל הָאֶצְבַּע", "מַד סְטוּרַצְיָה בְּמַבָּט נוֹסָף", "הָאַרְנָב מִתְרַגֵּל לִנְשֹׁם דֶּרֶךְ הַמַּסֵּכָה בִּשְׁכִיבָה", "הָאַרְנָב מַחֲזִיק אֶת הַמַּסֵּכָה בַּעֲדִינוּת", "הָעֵז מַכִּירָה אֶת הַמַּסֵּכָה מִקָּרוֹב"]
   }
 };
 
@@ -1443,7 +1463,7 @@ function updateAudienceUI(audience) {
     const gallery = equipmentMain.querySelector(".real-equipment");
     if (gallery) {
       const galleryCopy = vocalizedLittleEquipment?.gallery;
-      const captionKeys = ["photo_stethoscope", "photo_iv", "photo_rabbit_lying", "photo_rabbit_sitting", "photo_goat"];
+      const captionKeys = ["photo_stethoscope", "photo_iv", "photo_iv_tape", "photo_iv_wrap", "photo_oximeter", "photo_oximeter_alt", "photo_rabbit_lying", "photo_rabbit_sitting", "photo_goat"];
       gallery.querySelector(".eyebrow").textContent = galleryCopy?.eyebrow || dict.photo_gallery_eyebrow;
       gallery.querySelector("h2").textContent = galleryCopy?.title || dict.photo_gallery_title;
       gallery.querySelector(".real-equipment-heading > p:last-child").textContent = galleryCopy?.intro || dict.photo_gallery_intro;

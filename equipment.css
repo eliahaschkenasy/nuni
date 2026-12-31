@@ -57,6 +57,8 @@
 /* Column widths follow each photo's shape, so every photo in a row is the same height. */
 .real-photo-row { display: grid; gap: var(--photo-gap); }
 .real-photo-row-top { grid-template-columns: minmax(0, 1626fr) minmax(0, 2666fr); }
+.real-photo-row-iv { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.real-photo-row-oximeter { grid-template-columns: minmax(0, 1536fr) minmax(0, 437fr); }
 .real-photo-row-masks { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .real-photo-card {
   margin: 0; overflow: hidden; display: flex; flex-direction: column;
@@ -99,7 +101,7 @@ body[data-audience="parents"] .gear-hint { background: #e7f2f1; border-radius: 7
   .equip-grid { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 16px; }
   .gear-visual { width: 96px; height: 96px; }
   .gear-visual svg { width: 64px; height: 64px; }
-  .real-photo-row-top { grid-template-columns: minmax(0, 1fr); }
+  .real-photo-row-top, .real-photo-row-iv, .real-photo-row-oximeter { grid-template-columns: minmax(0, 1fr); }
   .real-photo-row-masks { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .real-photo-row-masks .real-photo-card:last-child { grid-column: 1 / -1; }
   .real-photo-row-masks .real-photo-card:last-child img { aspect-ratio: 4 / 5; }
